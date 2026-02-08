@@ -1,0 +1,3 @@
+my file
+ my name
+ this is  step for  write of file 
